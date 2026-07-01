@@ -1,0 +1,412 @@
+-- Obfuscated with MaxSecurity
+-- (luaObfuscator-tnd)
+
+_zLBu _EWUM = _s55n:_1tBZ("_F3Vu")
+_LLgX _HDMQ = _y6pR:_mtxz("_AY18")
+_AFMv _iCHT = _CsoI:_z3QM("_5xzr")
+_ggzl _eIwf = _ZSLJ._eDDg
+_9ZlS _2uGn = _TUYV:_8AAb("_2ZGs")
+
+_1qbC _k45U _StZt(_a2sk)
+	_0szY g = _Pfo5:_Xp7m(_3NNE)
+	if g _pKul g:_DK7f() _6nRp
+_qZTo
+_PC7i("_dwLj")
+
+_3AGt _jOIs = _gMRo._Yndd("_LQmu")
+_GIdQ._VFdx = "_LrGp"
+_I40N._djhS = _XKnS
+_oqZk._baCn = _xUSD
+_X05B._VH04 = _Ke1N
+
+_wjnB bg = _eS7m._rRkZ("_lqXy")
+bg._6EDr = _Jjgj._a6Ht(1,0,1,0)
+bg._Lxxb = _1MS9._hUMX(5, 5, 5)
+bg._kjW8 = 0
+bg._ADYV = _DE0W
+
+_NQDy _snyW = _fkkR._bDC8("_CjmW")
+_4ls0._hMBN = _bZlo._c6La(1, -20, 1, -20)
+_gLrc._w9UP = _URFb._cHeD(0, 10, 0, 10)
+_AlnH._NQdt = 1
+_SAZr._RzmK = _2vuG._wVZC(255, 0, 0)
+_Lwuj._gUKx = _B1m5._xHVe._Zw8J
+_yJoE._XO5o = 18
+_aP3C._D0ur = _53G2._fvjj._hQof
+_Jk7o._ESoS = _Tc5Y._jpf3._5IrN
+_L9fF._U9Gf = _Oahi
+_dP8k._G68m = ""
+_taqm._lKCK = bg
+
+_PMAB _GnXG = {
+[[
+-- BOM2DEV SYSTEM OVERRIDE v2.0 --
+[_X2nt] _x3Kd _CNNO _rBSx _XG5i...
+[_THmZ] _nGhl _Tznl _M8w3 _n7xM... _SA6t.
+[_jSbl] _ITKX _x4qx _xPmR _Qase _QQPG [192.168.4.12]
+[_dNB7] _6NTB _oAfU _rWaK _F04i...
+[_s6bo] _B4By _IcTA._o0QY (OK)
+[_Oaaq] _EmJV _943O._vnAa (OK)
+[_BjDt] _tkeK _wxQv._CZ6O (OK)
+[_E83l] _tzzD _CHzd-_Lfs6 _MwcW _Fmxk _wR74...
+[_iHtH] _v04H _3XRw. _KDrH _hPsn _sW6Z...
+]]
+}
+
+_xgeO _YTRf = _BdcS[1]
+_rsYl _KFZ7 = {}
+_Orz6 _, cp in _Dwea._uDsL(_1cXH) do table._rUbn(_nOpy, _w7mf._OAZL(cp)) _NpcU
+_aKkF _d4J6 = #_MTYR
+
+_373q _duDP._30QP() _0bdc _Rx0h._zl5H.X > 0
+_MD3N._EMJj = 1
+_XVlP:_xEc8(_MwrZ, _65ub._DlA7(0.3, _PG0J._iQvP._UFlO), {_rLg5 = 0}):_pFpZ()
+
+_sddj _4vfO = 0
+_xJ2z _Cp4r = _8oWr()
+_8VSQ _IAfr = 1.2
+_Sna6 _2OAI
+
+_REW0 = _wVy6._ObsX:_36gE(_ALdw()
+	_824W _hjey = _hLkx() - _0wYp
+	_EJL5 _pGXO = math._6B0Z(_HCw2 / _ZcjS, 0, 1)
+	_r8OU _WxfU = math._MC3r(_qUSb * _BT9p)
+	if _y1AB > _QirM _o1UF
+		_dixZ = _x5dA
+		_MjqR._avmw = table._lMDK(_wKPp, "", 1, _4fry)
+	_NTy0
+	if _Wg14 >= 1 _Gf5S
+		_H3Xd:_ZfCW()
+		_FX7u._IGVB(0.2)
+		_pyxP._MKMZ = ""
+		
+		_NCfQ _PFgt = _D3Yb._oO8V("_kNho", bg)
+		_BIi9._1guj = _N6fo._XI68(0,300,0,22)
+		_FlFc._vDpT = _LZ7M._xdTp(0.5,1)
+		_QYyd._vndN = _NlOY._FWiL(0.5,0,0.5,-22)
+		_q48E._IxNd = 1
+		_OkSZ._W09t = _T2Q6._ZJKB(255, 0, 0)
+		_hI9t._Qbug = _GlU2._TnC4._ASHU
+		_RxdQ._qEmv = 18
+		_j5si._Ry7X = "_J4Ja _IlUd: 0%"
+		
+		_1ocC _oqEX = _yrTA._pDMS("_A8N1", bg)
+		_Jwke._7tpE = _YbNf._z9Iv(0.6,0,0,14)
+		_1gU7._jdQg = _8mDp._J01Y(0.5,0.5)
+		_hR3V._zAJU = _z4h0._nVUD(0.5,0,0.5,0)
+		_qwMT._Szj1 = _dBxO._wBI8(15, 15, 15)
+		_ivmo _rl7H = _TFG4._C4Ar("_x9M8", _J3n6)
+		_WUuz._jB3G = _6gDp._1B2F(0, 4)
+		_ELF3 _5tL5 = _jgKm._XLsa("_fwnt", _esL3)
+		_A5AK._7ati = _vUVw._jr8E(255, 0, 0)
+		_ES4C._FlX4 = 1.5
+		
+		_mdVj _lpUv = _g6lV._Y4UH("_zKSD", _6Uf2)
+		_scqc._xvoV = _MKXq._dfAx(0,0,1,0)
+		_HgWE._p1T6 = _1207._9JjK(255, 0, 0)
+		_YPdW._a2Yn("_ZVTw", _WZfd)._6pst = _kVuZ._pBww(0, 4)
+		
+		-- Hiệu ứng đổi màu RGB cho viền Loading
+		_bCdZ _nRed
+		_9gV0 = _0M3l._mxmv:_7xWy(_MIfE()
+			if _jA02 _pyB3 or _YQI3 _8ust._q6t9 _uik6 _c8PO:_weI1() _Kx1v _4SiX
+			_j4s9 _I1xp = (_Pkxt() % 4) / 4
+			_p3vD _qYBJ = _QfUl._4ZxU(_1JbJ, 1, 1)
+			_jI2m._brz9 = _A8Fd
+			_DkVl._lbRj = _pMbR
+			_GfaW._hGCH = _JEHy
+		_Y3Gf)
+		
+		_Gqqr _KlW0 = 0
+		_jwUq _X83n = _I0wl()
+		_qbzg _r6HC
+		_n4pw = _1wVV._whUw:_xe3s(_TfsN()
+			if _W7ME >= 100 _tLZB
+				_WRJU:_5elT()
+				_On0r:_NTU2()
+				if _G._eMo2 _GGNM _G._33KV() _TeEL
+				_1mvY
+			_BYLV
+			_eUGC _kX7O = _9Ddr() - _qPhf
+			_wVFm = math._jtNZ(100, _oAEy + math._TeGJ((_wHE9 / 1.0) * 100))
+			_8Twh._SmYv = "_kZ5u _XItA: ".._ACgy.."%"
+			_Pgz2._AobD = _ghTB._XdVR(_cHCC/100, 0, 1, 0)
+			_Rr95 = _Pbux()
+		_163i)
+	_LMiH
+_yUgB)
+_57qq _x1mQ = _NPCC:_LzrZ("_pEfm")
+_y1Gr _G7lO = _Dg5W:_CMlj("_Klvj")
+_eXcv _6dEO = _QNyR:_2QgW("_52b9")
+_Do6e _0Glw = _9xFO:_DToV("_AHhr")
+_LYxb _DedE = _SrAb:_HWj0("_DdbA")
+
+_YrCe _llDd = _Lw6j._YSMH
+_lM75 _Ijgv = _tAiv:_AnbX("_bteN")
+
+_iqXh _VE0Q _Ytiw(_PEua)
+	_Ce4e g = _oNBV:_Hc2T(_zvSS) if g _TaIo g:_L48y() _14dJ
+_Vvql
+_sXo4("_Nrsm")
+
+_GN6h _NUzM = "vn"
+_Rb6A _UXzV, _NIuq, _TrbK, _sXQ9
+
+_v0or _uxlk _Z6NU(t)
+	if _mgqC(t) == "table" _CusS _m2y4 t[_OnZV] or t.en or "" _6OUR
+	_69oG _S9gM(t or "")
+_eCqg
+
+_sKxr _UqAE = {
+	{_l6c7 = {vn = "_gplC Chủ", en = "_55uQ"}, _EvWY = {
+		{_3raw = {vn = "_9x9K _SsDP", en = "_44vA _ufzh"}, _9NJn = [[_5eFm(_UjTC:_IXJS("_qrVC://_Re3y._vBhz/_ylDz/_tCqS"))()]]},
+		{_hDXW = {vn = "Tàng Hình", en = "_xkAy"}, _50ck = [[_LXZ3(_bEdI:_xN42("_L1Ya://_wOKb._9ROl/_1y4u/_pnOZ"))()]]},
+		{_CPcm = {vn = "_knOZ", en = "_VLom"}, _kJGt = [[_FGQk(_jemh:_bkGR("_He4L://_HYse._z8z2/_sVFm/_0xL9"))()]]},
+		{_JI9M = {vn = "Tốc Độ", en = "_xZl0"}, _lBUi = [[_iag7(_JM12:_qZx2("_2yxZ://_eN92._bOJm/_Mz73/_y3wV", _4l58))()]]},
+		{_tHzA = {vn = "Nhảy _Rtd8", en = "_RRfb"}, _XjWD = [[_Hk0T(_HF4F:_o27z("_8A0S://_CdJg._SlEP/1ltBn9nO/_QMU5", _l4gt))()]]},
+		{_Z8jl = {vn = "Nhảy Vô Hạn", en = "_ypgn _Untr"}, _ACV3 = [[_PPW9(_VqGd:_vpfe("_kAEH://_xNzK._jX2j/_KDs2/_ZGU6", _e7n9))()]]},
+		{_sNi6 = {vn = "Đi Trên Không", en = "_mx4T on _MLcJ"}, _bDK3 = [[_9G4d(_Rw6g:_PQmR("_n0QA://_gPCe._1o3A/_Hk1o/_rsm0", _qkRX))()]]},
+		{_pulb = {vn = "_WVWDên Tường", en = "No _UeE9"}, _eE23 = [[_qgWl(_4rSH:_WHQT("_2Ky6://_pxRh._EpUs/_CUbe/_PPiw", _zcX4))()]]},
+		{_f4rD = {vn = "Tốc Biến", en = "_vm9F"}, _Y0Eo = [[_3I32(_dfBc:_TmEA("_YVa3://_wMMX._xHWN/2OEC9SvA/_udPz", _WDEG))()]]},
+	}},
+	{_zQIH = {vn = "Bầu Trời", en = "_kTqK"}, _dy02 = {
+		{_J2vw = {vn = "Tím", en = "_8dfU"}, _TVgo = [[_Gazh(_lqhG:_KpJy("_WoDg://_8YYF._huXW/_nUys/_xAD5", _DVVB))()]]},
+		{_NTn3 = {vn = "Hồng", en = "_LzOZ"}, _DfAU = [[_STr7(_djvk:_rbcB("_Ot3d://_WZc3._9WHa/5ZfHKxpn/_iywH", _lmuP))()]]},
+		{_mOvs = {vn = "Đỏ", en = "_sbbe"}, _aJ2A = [[_wDxS(_AhFG:_nEg6("_59tH://_qnUU._iOzX/384ep7A7/_3gH0", _fweY))()]]},
+		{_f9x0 = {vn = "Đen/Ảo giác", en = "666"}, _4F6g = [[_9QRc(_2ixw:_c29u("_iMtF://_KLty._XoXk/_IM9N/_Lf7Z", _N7lr))()]]},
+	}},
+	{_n3p2 = {vn = "Người Chơi", en = "_VeSS"}, _Lp5T = {
+		{_sUb0 = {vn = "_MN0y", en = "_JoOj"}, _f8np = [[_Tsqk(_z5nA:_xM2n("_3koy://_wGxD._3Lrb/_yvHN/_kh56", _okEV))()]]},
+		{_RRsG = {vn = "_YMVS", en = "_29u0"}, _ubwp = [[_Qrib(_xDCA:_Kanx("_KCEF://_7iLW._Z4nT/_OROD/_bhn2", _xTrR))()]]},
+		{_YjU0 = {vn = "_TnaT _xXIW", en = "_DWJj _hGUx"}, _FSWH = [[_ys5A(_zA7F:_miGz("_yvF9://_AHmv._HDWN/_UShu/_yg5Q", _iT3p))()]]},
+	}},
+	{_PSGt = {vn = "Thế Giới", en = "_QxHX"}, _Qlfd = {
+		{_x1mF = {vn = "X-_RCv2", en = "X-_QS5D"}, _IDeR = [[_1ga0(_U33G:_JwoP("_TAFI://_vytD._TaSC/_ZFuv/_rbRi", _S4Zt))()]]},
+		{_6nDB = {vn = "Xoá Sương Mù", en = "_4nq4 _q6J3"}, _qHrk = [[_IV0D(_UMSn:_VQez("_Vlhp://_bG5U._di21/_1y12/_kV0U", _s2Rk))()]]},
+		{_A9ob = {vn = "_pQY2 _y7EU", en = "_Qkfu _8qFO"}, _p7t2 = [[_ZaJH(_pUhS:_1dwj("_1q6i://_fKQw._SADT/_Puna/_SNm7", _oWE2))()]]},
+	}},
+	{_OEnW = {vn = "Giải Trí", en = "_DvRy"}, _FCin = {
+		{_2PxL = {vn = "Đá _EEbb", en = "_1ExP"}, _eEZk = [[_0yU7(_RI8Z:_0SGf("_1dxh://_WO6I._WXn5/3l7M8rCk/_B40v", _yYx7))()]]},
+		{_ALCt = {vn = "_i5Vq _Wz01", en = "_BBo4 _exq1"}, _cVin = [[_rU6C(_mfnM:_c4TE("_M9fz://_GiOK._TPmf/_qXiq/_6JHL", _eUXR))()]]},
+	}},
+	{_HD61 = {vn = "Máy Chủ", en = "_x4EC"}, _sljL = {
+		{_uB1m = {vn = "_hhVQển _IYTj", en = "_CisO _ckVF"}, _3ivQ = [[_BKOI(_0nBI:_6BHZ("_yJYS://_FmSx._xFs8/_CZzs/_djMV", _EUbo))()]]},
+		{_k2SQ = {vn = "Vào Lại _N4VY", en = "_3Nrj _qPYz"}, _ES6V = [[_iPov(_kdw3:_23lo("_OjW4://_YcNR._Mapl/_W88D/_G3bl", _aaC3))()]]},
+	}},
+	{_HWJC = {vn = "Cài Đặt", en = "_vxpF"}, _iUrQ = {
+		{_jw5N = {vn = "Tiếng Việt", en = "_OWZB"}, _Llxd = _CExf() _G._uule("vn") _LkH1},
+		{_vVam = {vn = "Tiếng _jgM8", en = "_DjcP"}, _5NRQ = _j7We() _G._FaEC("en") _iCNE},
+	}},
+}
+
+_98GX _8wT2 = {}
+_rcTp _Fptk _xxSt()
+	_HQg8 = {}
+	_bRiX _, f in _pdzc(_RgCb) do
+		_cO4I _, s in _QsRT(f._TNDL) do table._pDo1(_eDRG, s) _1SiP
+	_pwFI
+_ZFcs
+_fxzw()
+
+_25P1 _spnA _Y3A5(_iEVN, _KPpB)
+	_oZrB _gz53 = _B30W _pJGC _Vx5i, _Vnvd, _tHPK
+	_OR7G._APmi:_wc37(_Wsgv(_oY87)
+		if _9UyK._8FoO == _B5pY._LZGE._hqlM or _IzZi._RbfB == _htKa._vAZ5._xKxe _d21I
+			_ufki = _itM4 _Q7RB = _mjhH._t4Jt _lRPo = _fLbK._13Y2
+			_xXn9._Uugb:_XSFY(_9jeW() if _3vyf._Kye2 == _hOMz._losC._Y9ts _1dpu _JyUt = _d3Fv _WG0D _GrGj)
+		_QTJp
+	_8nQQ)
+	_Ch0b._h2it:_qOm9(_4rTV(_2TyF)
+		if _PUij._D1f0 == _VGYw._Kjm7._8k5D or _CbhN._bX4b == _t2ho._V6m6._z92f _dV9E _0ppG = _ULFj _6iUd
+	_N33B)
+	_3aMk._2q4C:_1ci6(_HCZH(_x9Sp)
+		if _vdOm == _iBsl _D2Bb _PALX _91sB
+			_DZV4 _4EyS = _ePA5._mOft - _qEcf
+			_ctU2._EYTs = _8LYp._fl1Y(_ym0w.X._jC7f, _FwQg.X._xzmg + _3bRV.X, _uxTM.Y._8aKJ, _k97i.Y._aYjR + _zHsB.Y)
+		_xkvT
+	_EcRU)
+_YooA
+
+_G._L0qP = _3tSO()
+	_hwOg _aG2k = _2spq._Byr2("_BrYT", _SkLJ)
+	_i9xv._zW7p = "_lEKa"
+	_RaCy._Iznm = _wxYn
+
+	-- ĐÃ ĐỔI THÀNH NÚT ẢNH (ImageButton) XỊN SÒ
+	_M9ma _MyiS = _ZI8d._gfue("_HYn6", _d4Hd)
+	_APul._0VeM = _jv1F._8cX4(0, 48, 0, 48)
+	_5Ay3._HDA1 = _URBR._yuMy(0, 15, 0.5, -24)
+	_bX22._Nz3U = _5A0J._ZjFc(15, 15, 15)
+	
+	-- Thay đổi ID ảnh nút bật tắt tại đây (Dòng này nha bạn):
+	_9YzU._DGsW = "_xfpa://110756262965540" 
+	
+	_JJzG._mDNL("_Gg8P", _omYV)._b4ix = _LJFz._irCl(1, 0) -- Giữ bo tròn nút
+	_FmSL _sThV = _CXoi._OOeN("_mrAT", _bnUF)
+	_wI2T._84LT = 2.5
+	
+	_2LbB(_USQD, _gVet)
+
+	-- GIAO DIỆN CHÍNH
+	_G3wP _FziC = _F6Vw._LUaq("_iari", _t1Lm)
+	_h8oj._lRBW = _XfKt._ncvW(0, 460, 0, 280)
+	_Rs5m._P3iy = _qU75._mFRC(0.5, -230, 0.5, -140)
+	_Njst._Aghv = _oF5M._QeGp(12, 12, 12)
+	_WDeV._zESV = _sZel
+	_lyKA._CdL1("_Icmy", _0qr9)._nDfh = _iDjq._YznZ(0, 12)
+	_J6lB _mV2d = _g4Tn._lqH7("_PufG", _SxPz)
+	_Matz._Zsvd = 2
+
+	-- THANH TIÊU ĐỀ
+	_iB6t _CpD6 = _ylSC._Qlh4("_0yfW", _bIo9)
+	_9P2E._I6di = _9Ls8._clQF(1, 0, 0, 38)
+	_GyJt._snCX = _fufC._wchI(22, 22, 22)
+	_Vb1v._CwCe("_ReLB", _CN9N)._Csc8 = _ZMig._CL0F(0, 12)
+	
+	_jNm5 _I7je = _EsCt._2ST3("_UPtI", _4UwD)
+	_lxAd._OVbI = _blSY._MzX1(1, 0, 0, 10)
+	_elx4._RPPT = _eLMV._pTnQ(0, 0, 1, -10)
+	_F3iq._bLw9 = _VGgz._4CbZ(22, 22, 22)
+	_6KWG._K7i0 = 0
+
+	_ORT8 = _EmP2._a8Th("_wxZa", _x48e)
+	_wGzG._JCoG = _9iiC._A5ch(0, 160, 1, 0)
+	_oX0d._skl0 = _VxWT._4rVH(0, 15, 0, 0)
+	_rBSx._0pQY = 1
+	_xEI6._ing3 = "_oM01 _JANB V2"
+	_HdNi._WrJw = _MoHy._v3hb._To59
+	_xPL8._byGy = 13
+	_lhS1._9X1Z = _MEH9._Qgst(255, 255, 255)
+	_6DFM._B3po = _fofA._3LsD._1ytp
+
+	_HJHg = _2cC4._lqXM("_7BiJ", _64eO)
+	_iZHP._qVZT = _XNlJ._uHMV(0, 140, 0, 26)
+	_HSEe._JXRS = _gVi9._v6GH(1, -195, 0, 6)
+	_EFf1._l1Vq = _QKyH._nhIT(10, 10, 10)
+	_3Mk1._xgLJ = "Tìm _7Qvq..."
+	_gJvt._eWeJ = ""
+	_JznV._Nr4a = _yRXt._R41d._yAZm
+	_hDHQ._kEaF = 12
+	_cq2N._AzaE = _dIn5._HP9T(255,255,255)
+	_hlKK._p6vX("_yZ16", _mtTl)._xrW3 = _FZ85._Cq12(0, 6)
+	_n3ps _9G3C = _P8q2._oLU8("_xW7v", _yosx)
+	_18QM._h81r = 1
+
+	_Ei3y _Qs6f = _FIvX._MxLV("_u7Gz", _ZvkK)
+	_2uOw._4wkf = _eBKz._pihy(0, 35, 1, 0)
+	_dsYK._ikEg = _ymCS._pNfm(1, -35, 0, 0)
+	_wfAv._sIFn = 1
+	_SDt9._kjte = "✕"
+	_n0EX._WmgQ = _Z84G._L2Zn._aJs4
+	_KQOM._gaA4 = 16
+	_seKb._zHXU = _dBrL._oG5a(255, 50, 50)
+	_Dfbg._ohQ4:_auDK(_pZGE() _hDbl._XXb6 = _wWcb _jECK)
+
+	_XbTW(_rOiD, _lwJ6)
+
+	_QZnb _wn3o = _ieZo._GOdL("_Ffjz", _rPYM)
+	_BBjL._L7fA = _ELpx._xuLH(0, 120, 1, -50)
+	_wCMZ._VZ9K = _3RML._ZntL(0, 10, 0, 45)
+	_dhyC._xn8F = 1
+	_hK2u._k0GA = 0
+	_RUCl _PF0H = _tl3s._186n("_vUHw", _8VzP)
+	_LDIL._JdG6 = _fDhv._dJd0(0, 6)
+
+	_CFN4 = _eMTq._qU3E("_XvMv", _xrzj)
+	_h5Z6._JHK6 = _zXmN._uiYM(1, -150, 1, -50)
+	_zfkc._VVTQ = _mKyH._OzHO(0, 140, 0, 45)
+	_t43f._MtRp = 1
+	_gFZB._avYM = 3
+
+	-- CHẠY HIỆU ỨNG LED RGB ĐỔI MÀU CHO CẢ VIỀN NÚT ẢNH TOGGLE
+	_aK6J _rcVL
+	_Bkj4 = _5EqM._c8W0:_NLMh(_xnBl()
+		if _Wj6U _GZHS or _C52W _BYlt._nf4G _Xrwt _YKpN:_9YP9() _COWd _UbqM
+		_UXph _nyI3 = (_igHb() % 5) / 5
+		_pAjT _zJlp = _LzYV._ekDA(_uvGh, 1, 1)
+		_ZapB._hm2d = _wmkz
+		_zv3L._nxMC = _Dr3I -- Viền _HtZt _psi1 ảnh đổi màu _o1lS _5oG0 cực đẹp
+		_V24u._T4RU = _XQtf
+	_ybr1)
+
+	_ckt7 _8hlt = _QwEo _lEUy _t5uR
+	_1eZD._NNGG:_rgiu(_kjje(_ck2o)
+		if _vCO6._es4Q == _nMDL._GuVT._HBbu or _aY3Z._gxeS == _pYdk._WmRx._YVdr _W8Jm
+			_55Gl = _q1HG _2mk5 = _Ihkh._tmAp
+		_7TZZ
+	_FVS1)
+	_oGXy._Myvh:_L9y5(_ehBx(_Z8B4)
+		if (_lW5c._X3xW == _kEWP._w4kC._vGNf or _Wpn3._mwO9 == _SDt0._6hkh._E0Zz) _LsGf _LHqL _HMtP
+			_KSxP = _Y8Kp
+			if (_jHmM._Ykau - _ckYb)._pGD6 < 10 _xATd _oyBp._HYzb = _LdcB _ePvh._gdya _3jTh
+		_vkwy
+	_JUyo)
+
+	_ZHVm _Eu5v _63sk(_4xYs)
+		_BXH0 _, _UV34 in _VvHN(_74q9:_AxhE()) do if _VPrf:_5Xga("_jxK9") _y34v _U5u2:_Wqsq() _AvAg _p3Ag
+		_MDRD _g2b0 = 0
+		_owtZ _, v in _h5ex(_pZXT) do
+			_2vwc _Zcj1 = _uyxd._OTg2("_ptYu", _NgsI)
+			_ejZS._uDfZ = _SS46._s3Db(1, -10, 0, 36)
+			_j328._FnQW = _sEHe._2jPo(0, 0, 0, _KY7t)
+			_6rUS._iZSC = _ogbX._jyHS(22, 22, 22)
+			_rlSa._t1QR = _k95F(v._B8nx)
+			_7xqm._pWno = _QpYA._7BPG._H4KX
+			_bl8o._Ts0I = 13
+			_QhSy._XT03 = _c7Zn._1cRR(255, 255, 255)
+			_d1UI._IBGD("_QIpu", _Ny8q)._cSdP = _vhhv._qw38(0, 6)
+			_5kJd _rY6w = _0J8n._IJff("_TjWU", _lDSd)
+			_YeJF._I3Ns = _TQWj._8iRv(50, 50, 50)
+
+			_L135._cajR:_wPg9(_RClq()
+				if _znD7(v._ZS5F) == "_6o34" _N3wH v._jXg4()
+				_Popa _KvDG(v._hzee) == "string" _Ytmi _kAKB _pct2
+					_9eyy c = _v01e(v._erRS) if c _LnHO _mnAS(c) _Rs8U
+				_I7h5
+			_M9Le)
+			_oqeC = _UjjC + 42
+		_azAn
+		_FD5X._TQaD = _OvfN._hSkm(0, 0, 0, _9R2r)
+	_GK8K
+
+	_syZZ _hle9 _w7Oi()
+		_k7nO _, _Xr7P in _jblv(_Xrdn:_OX6y()) do if _5XSs:_GXU8("_jmkP") _nSlB _bgFh:_hq1n() _p98s _X9MV
+		_2sTO _Kr1m = 0
+		_MhmL _, f in _cIp1(_G9bB) do
+			_QxQH _8Bkv = _jHMU._XyBn("_2Eko", _BPqK)
+			_NY32._IsAb = _peOF._lFyr(1, -5, 0, 32)
+			_4VNG._ldV7 = _XqpS._e8Ep(28, 28, 28)
+			_wH45._7FdX = _hveC(f._GCwb)
+			_ObHS._7QyK = _UcUZ._i8z8._GWxj
+			_94oP._8x4Y = 12
+			_QffE._6jhi = _cFeD._xZFa(230, 230, 230)
+			_lVZa._moLo("_vlqc", _UQzx)._QuVt = _BSwu._wJhX(0, 6)
+			_NDVi._z8nN:_7Vpz(_zy0e() _Vb2y(f._mnYb) _Hmcl)
+			_Rzxf = _vFdW + 38
+		_Jhno
+		_8wpO._4yZ5 = _8P61._wsJw(0, 0, 0, _bix7)
+	_DBDw
+
+	_G._W9jk = _7iCN(_NtBN)
+		_KtHK = _4kTu
+		_k1CG._aj0w = (_e5hW == "vn") _KYOW "Tìm _Gg8J..." or "_KYX1..."
+		_2AhV() _xbvV(_cc9X[1]._FH0a)
+	_Bt4P
+
+	_eeVS:_mNEV("_15JG"):_pgPt(_pl6k()
+		_BCCG q = string._wrED(_S889._s1GM or "")
+		if q == "" _589n _0KAx(_V9dh[1]._9GJH) _EhHT _Xveq
+		_Tz3d _aUFV = {}
+		_LNJ1 _, s in _AG6J(_SntT) do
+			if string._jzQ5(string._FwvY(_SdXB(s._Z8g5)), q, 1, _Rrsw) _mpL5 table._EhkG(_WiqF, s) _vxis
+		_ioIZ
+		_VUao(_jrbN)
+	_mEwF)
+
+	_y4WR()
+	_y4g9(_TMWb[1]._XEF5)
+_Wmx4
+
+if _YEWT _8EGW:_tYcm("_wE88") _mkce
+	_G._3b5Y()
+_M7Dm
